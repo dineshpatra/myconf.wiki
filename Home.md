@@ -9,9 +9,13 @@
 <pre>
 &lt;VirtualHost instablood.xyz:80&gt;
     ServerAdmin dineshpatra28@gmail.com
-    DocumentRoot "C:/xamppnew/htdocs/<your project folder name>"
+    DocumentRoot "C:/xamppnew/htdocs/&lt;your project folder name&gt;"
     ServerName example.com www.example.com
     ErrorLog "logs/example.com" # Optional
 &lt;/VirtualHost&gt;
+</pre>
+* Now open file <path to xampp folder>/xampp/apche/conf/httpd.conf . If the following line is commented then , uncomment it.
+<pre>
+Include conf/extra/httpd-vhosts.conf
 </pre>
 
