@@ -14,8 +14,9 @@
     ServerAlias www.example.com
 &lt;/VirtualHost&gt;
 </pre>
-* Now open file <path to xampp folder>/xampp/apche/conf/httpd.conf . If the following line is commented then , uncomment it.
+* Now open file <path to xampp folder>/xampp/apche/conf/httpd.conf . If the following lines are commented then , uncomment it.
 <pre>
+LoadModule vhost_alias_module modules/mod_vhost_alias.so
 Include conf/extra/httpd-vhosts.conf
 </pre>
 
